@@ -1,0 +1,81 @@
+{
+  "device": "cpu",
+  "torch_version": "2.14.1+cpu",
+  "cuda_available": false,
+  "fvm_measured": [
+    {
+      "name": "Coarse FVM (28\u00d718\u00d722)",
+      "grid": "28\u00d718\u00d722",
+      "active_cells": 1022,
+      "total_cells": 11088,
+      "time_steps": 30,
+      "assemble_s": 0.0297,
+      "solve_s": 0.0127,
+      "total_s": 0.0424,
+      "mean_final_temp_K": 994.7169799804688,
+      "max_final_temp_K": 1401.9232177734375,
+      "is_measured": true
+    },
+    {
+      "name": "Medium FVM (40\u00d724\u00d730)",
+      "grid": "40\u00d724\u00d730",
+      "active_cells": 2737,
+      "total_cells": 28800,
+      "time_steps": 40,
+      "assemble_s": 0.0684,
+      "solve_s": 0.0535,
+      "total_s": 0.1218,
+      "mean_final_temp_K": 995.9319458007812,
+      "max_final_temp_K": 1401.7720947265625,
+      "is_measured": true
+    },
+    {
+      "name": "Fine FVM (52\u00d732\u00d740)",
+      "grid": "52\u00d732\u00d740",
+      "active_cells": 6469,
+      "total_cells": 66560,
+      "time_steps": 50,
+      "assemble_s": 0.118,
+      "solve_s": 0.201,
+      "total_s": 0.319,
+      "mean_final_temp_K": 996.5006103515625,
+      "max_final_temp_K": 1401.0458984375,
+      "is_measured": true
+    }
+  ],
+  "pinn_inference_measured": [
+    {
+      "num_points": 1622,
+      "elapsed_s": 0.0029184999875724316,
+      "throughput_pts_per_s": 555764.9501136909,
+      "device": "cpu",
+      "amp_enabled": false
+    },
+    {
+      "num_points": 66502,
+      "elapsed_s": 0.06496590003371239,
+      "throughput_pts_per_s": 1023644.7115408314,
+      "device": "cpu",
+      "amp_enabled": false
+    },
+    {
+      "num_points": 250000,
+      "elapsed_s": 0.27129629999399185,
+      "throughput_pts_per_s": 921501.6939248213,
+      "device": "cpu",
+      "amp_enabled": false
+    },
+    {
+      "num_points": 1000000,
+      "elapsed_s": 1.1499924999661744,
+      "throughput_pts_per_s": 869570.888531372,
+      "device": "cpu",
+      "amp_enabled": false
+    }
+  ],
+  "pinn_full_41_frame_s": 0.06496590003371239,
+  "speedup_vs_fine_fvm": 4.91026830744226,
+  "industry_cht_cfd_reference_s": 14400.0,
+  "speedup_vs_industry_cfd_est": 221654.74491275407,
+  "peak_throughput_pts_per_s": 1023644.7115408314
+}
